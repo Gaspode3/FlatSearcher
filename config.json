@@ -5,7 +5,7 @@
   "rooms_max": 10,
   "default_rooms": "2+",
   "notify_rooms_min": 3,
-  "max_price_usd": 85000,
+  "max_price_usd": 105000,
   "min_area_m2": 0,
   "spacious_area_m2": 60,
   "keep_inactive_days": 14,
